@@ -8,6 +8,7 @@ android {
         version = release(37)
     }
 
+
     defaultConfig {
         applicationId = "com.example.a9androidlocalizacion"
         minSdk = 24
